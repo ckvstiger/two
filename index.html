@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>程式設計實務｜115 學年度商業與管理職群學習單全解析</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="tech-bg" aria-hidden="true"></div>
+  <div class="tech-grid" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <div class="brand-icon">&lt;/&gt;</div>
+        <div class="brand-text">
+          <span>程式設計實務．數位解析站</span>
+          <span class="brand-sub">115 學年度國中技藝教育課程｜商業與管理職群</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#unit-23" class="active">學習單 23-24</a></li>
+        <li><a href="#unit-25">學習單 25-26</a></li>
+        <li><a href="#sim-odd-even">互動演算法</a></li>
+        <li><a href="#original-sheets">原始圖檔</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" id="btnPrint" title="列印或匯出 PDF">🖨️ 列印 / PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            115 學年度・商業與管理職群・學習單全攻略
+          </div>
+          <h1>
+            程式設計實務<br />
+            <span class="gradient-text">習題詳解 × 重點圖解 × 學習心得</span>
+          </h1>
+          <p class="hero-desc">
+            完整收錄 <strong>學習單 23-24</strong> 與 <strong>學習單 25-26</strong> 全部 10 道精選習題、逐題選項剖析、互動式編譯管線與奇偶數流程圖模擬器，並提供可直接參考抄寫的【重點整理】與【學習心得】範本。
+          </p>
+          <div class="hero-cta">
+            <a href="#unit-23" class="btn btn-primary">🚀 進入學習單 23-24</a>
+            <a href="#unit-25" class="btn btn-outline">⚡ 進入學習單 25-26</a>
+            <a href="#original-sheets" class="btn btn-ghost">🖼️ 對照原始題本</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <div class="stat-value">10</div>
+              <div class="stat-label">完整習題詳解</div>
+            </div>
+            <div class="stat-chip">
+              <div class="stat-value">2</div>
+              <div class="stat-label">重點整理範本</div>
+            </div>
+            <div class="stat-chip">
+              <div class="stat-value">2</div>
+              <div class="stat-label">學習心得範本</div>
+            </div>
+            <div class="stat-chip">
+              <div class="stat-value">3+</div>
+              <div class="stat-label">互動科技圖解</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/hero-tech.jpg" alt="程式設計與微處理器科技架構視覺圖" />
+          <div class="hero-visual-overlay">
+            <div class="hud-bar">
+              <div class="hud-code">COMPILE → LINK → LOAD → EXECUTE</div>
+              <span class="hud-tag">SYSTEM READY</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mode Switch Control Strip -->
+    <section class="control-strip" aria-label="學習模式切換">
+      <div class="mode-group">
+        <span class="mode-label">⚡ 檢視模式：</span>
+        <div class="segmented" role="tablist">
+          <button class="seg-btn active" id="modeStudy" role="tab" aria-selected="true">📖 解答解析模式（顯示全部答案）</button>
+          <button class="seg-btn" id="modeQuiz" role="tab" aria-selected="false">🎯 自我測驗模式（隱藏答案作答）</button>
+        </div>
+      </div>
+      <div class="mode-group">
+        <span class="score-pill" id="quizScorePill">✅ 學習單總題數：10 題（全數附詳解）</span>
+        <button class="btn btn-ghost btn-sm" id="btnResetQuiz" style="display:none;">↺ 重新測驗</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         UNIT 1: 學習單 23-24 (23.jpg)
+         ==================================================================== -->
+    <section id="unit-23" class="unit-section">
+      <div class="unit-banner">
+        <div>
+          <div class="unit-kicker">MODULE 01 // WORKSHEET 23 - 24 (23.JPG)</div>
+          <h2 class="unit-title">單元一：程式編譯流程、翻譯程式與演算法特性</h2>
+          <div class="unit-meta">
+            <span class="meta-tag">職群：商業與管理職群</span>
+            <span class="meta-tag">職群主題：程式設計實務</span>
+            <span class="meta-tag accent">課程內容：1. 程式設計實務</span>
+            <span class="meta-tag">快速核對：1.(A) 2.(D) 3.(C) 4.(A) 5.(B)</span>
+          </div>
+        </div>
+        <button class="btn btn-outline btn-sm" data-open-modal="23.jpg" data-modal-title="原始學習單 23-24（23.jpg）">
+          🔍 查看原始圖檔 23.jpg
+        </button>
+      </div>
+
+      <!-- 1. 習題解答與詳解 -->
+      <div class="block-header">
+        <h3 class="block-title">
+          <span class="block-icon">01</span>
+          【習題】逐題答案與詳細解析（第 1～5 題）
+        </h3>
+      </div>
+
+      <div class="quiz-grid" id="quiz-unit-23"></div>
+
+      <!-- 圖解 1：互動式編譯與執行管線 -->
+      <div class="visual-panel">
+        <div class="visual-header">
+          <div>
+            <div class="visual-title">⚙️ 互動圖解：高階語言編譯與執行管線（對應第 1、2 題）</div>
+            <div class="visual-subtitle">點擊任意階段卡片或按下「播放流程動畫」，秒懂 <code>b → a → d → e → c</code> 完整順序！</div>
+          </div>
+          <button class="btn btn-primary btn-sm" id="btnPlayPipeline">▶ 播放編譯動畫</button>
+        </div>
+
+        <div class="pipeline-track" id="pipelineTrack">
+          <div class="pipe-node active" data-step="0">
+            <div class="pipe-step">步驟 1 (b)</div>
+            <div class="pipe-icon">⌨️</div>
+            <div class="pipe-name">編寫原始碼</div>
+            <div class="pipe-file">main.c / app.cpp</div>
+          </div>
+          <div class="pipe-node" data-step="1">
+            <div class="pipe-step">步驟 2 (a)</div>
+            <div class="pipe-icon">🔄</div>
+            <div class="pipe-name">編譯程式原始碼</div>
+            <div class="pipe-file">Compiler 編譯器</div>
+          </div>
+          <div class="pipe-node" data-step="2">
+            <div class="pipe-step">步驟 3 (d)</div>
+            <div class="pipe-icon">🧩</div>
+            <div class="pipe-name">產生程式目的碼</div>
+            <div class="pipe-file">main.obj / .o</div>
+          </div>
+          <div class="pipe-node" data-step="3">
+            <div class="pipe-step">步驟 4 (e)</div>
+            <div class="pipe-icon">🔗</div>
+            <div class="pipe-name">連結目的碼</div>
+            <div class="pipe-file">Linker → main.exe</div>
+          </div>
+          <div class="pipe-node" data-step="4">
+            <div class="pipe-step">步驟 5 (c)</div>
+            <div class="pipe-icon">🚀</div>
+            <div class="pipe-name">載入可執行檔</div>
+            <div class="pipe-file">Loader → RAM &amp; CPU</div>
+          </div>
+        </div>
+
+        <div class="pipe-detail-box" id="pipeDetailBox">
+          <div class="pipe-detail-text">
+            <strong>步驟 1（選項 b）編寫程式原始碼：</strong>程式設計師使用高階語言（如 C、C++、Java）撰寫人類容易閱讀的原始程式碼（Source Code），此時電腦 CPU 還無法直接看懂。
+          </div>
+          <div class="pipe-detail-code">Source Code (.c)</div>
+        </div>
+
+        <!-- 翻譯程式對照表（對應第 3 題） -->
+        <div class="tech-table-wrap">
+          <table class="tech-table">
+            <thead>
+              <tr>
+                <th>翻譯程式名稱</th>
+                <th>英文名稱</th>
+                <th>翻譯對象</th>
+                <th>是否為高階語言翻譯程式？</th>
+                <th>運作特色</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>編譯器</strong>（第3題 b）</td>
+                <td><code>Compiler</code></td>
+                <td>高階語言（如 C、C++）</td>
+                <td><span class="badge-ok">✔ 是</span></td>
+                <td>一次將整份原始碼翻譯成目的碼，執行速度快</td>
+              </tr>
+              <tr>
+                <td><strong>直譯器</strong>（第3題 c）</td>
+                <td><code>Interpreter</code></td>
+                <td>高階語言（如 Python、JS）</td>
+                <td><span class="badge-ok">✔ 是</span></td>
+                <td>逐行翻譯並立刻執行，除錯方便</td>
+              </tr>
+              <tr>
+                <td><strong>組譯器</strong>（第3題 a）</td>
+                <td><code>Assembler</code></td>
+                <td>低階「組合語言」</td>
+                <td><span class="badge-no">✘ 否（低階用）</span></td>
+                <td>將組合語言助記碼（如 MOV、ADD）轉成機器碼</td>
+              </tr>
+              <tr>
+                <td><strong>口譯器</strong>（第3題 d）</td>
+                <td>—</td>
+                <td>非電腦翻譯程式名詞</td>
+                <td><span class="badge-no">✘ 否（干擾項）</span></td>
+                <td>人類語言的口譯人員，並非程式開發工具</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 圖解 2：演算法五大特性 + ACID 區別 -->
+      <div class="visual-panel">
+        <div class="visual-header">
+          <div>
+            <div class="visual-title">🧠 核心圖解：演算法五大必備特性（對應第 4、5 題）</div>
+            <div class="visual-subtitle">記住這 5 大支柱，絕不再與資料庫交易（ACID）的「一致性、不可分割性」混淆！</div>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-en">01 / INPUT</div>
+            <div class="pillar-zh">輸入</div>
+            <div class="pillar-desc">可以有 <strong>0 個或多個</strong> 外部輸入資料作為運算來源。</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-en">02 / OUTPUT</div>
+            <div class="pillar-zh">輸出</div>
+            <div class="pillar-desc">必須產生 <strong>至少 1 個</strong> 明確的運算結果輸出。</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-en">03 / DEFINITENESS</div>
+            <div class="pillar-zh">明確性</div>
+            <div class="pillar-desc">每一個步驟都必須清楚無歧義，不能模稜兩可。</div>
+          </div>
+          <div class="pillar-card highlight-card">
+            <div class="pillar-en">04 / FINITENESS ★考點</div>
+            <div class="pillar-zh">有限性</div>
+            <div class="pillar-desc">必須在<strong>有限步驟內終止</strong>，絕不能陷入無窮迴圈！</div>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-en">05 / EFFECTIVENESS</div>
+            <div class="pillar-zh">有效性</div>
+            <div class="pillar-desc">每個步驟都必須是基本、可行且能在有限時間內執行的。</div>
+          </div>
+        </div>
+
+        <div class="pipe-detail-box" style="margin-top: 16px; border-color: rgba(245, 158, 11, 0.4);">
+          <div class="pipe-detail-text">
+            <strong style="color:#fbbf24;">⚠️ 第 5 題易錯陷阱解析：</strong>
+            選項 (C) <strong>一致性 (Consistency)</strong> 與 (D) <strong>不可分割性 (Atomicity)</strong> 其實是「資料庫交易管理（ACID 原則）」的四大特性，與「演算法」五大特性不同；選項 (A) 開放性則為干擾詞。因此正確答案唯一是 <strong>(B) 有限性 (Finiteness)</strong>！
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 學習單 23-24 重點整理 & 學習心得 -->
+      <div class="block-header">
+        <h3 class="block-title">
+          <span class="block-icon emerald">02</span>
+          【重點整理】與【學習心得】完整解答（學習單 23～24）
+        </h3>
+      </div>
+
+      <div class="dual-grid">
+        <!-- 重點整理 -->
+        <div class="sheet-box summary-box">
+          <div class="sheet-box-head">
+            <div class="sheet-box-title">📌 學習單-23【重點整理】</div>
+            <button class="btn btn-outline btn-sm" data-copy-target="copy-summary-23">📋 複製抄寫版</button>
+          </div>
+          <ul class="summary-list">
+            <li>
+              <strong>1. 高階語言執行流程（必考順序）</strong>
+              編寫原始碼 (b) → 編譯程式編譯 (a) → 產生目的碼 (d) → 連結程式連結函式庫成可執行檔 (e) → 載入程式載入記憶體執行 (c)。
+            </li>
+            <li>
+              <strong>2. 程式語言翻譯程式分類</strong>
+              高階語言使用「編譯器 (Compiler)」或「直譯器 (Interpreter)」；低階的組合語言才使用「組譯器 (Assembler)」。
+            </li>
+            <li>
+              <strong>3. 演算法 (Algorithm) 的定義</strong>
+              將解決問題的方法與步驟，依序以文字敘述、流程圖或虛擬碼等方式清楚表達出來。
+            </li>
+            <li>
+              <strong>4. 演算法五大必備特性</strong>
+              輸入 (Input)、輸出 (Output)、明確性 (Definiteness)、<strong>有限性 (Finiteness)</strong>、有效性 (Effectiveness)。
+            </li>
+          </ul>
+
+          <div class="handwrite-card">
+            <span class="handwrite-label">✍️ 精簡抄寫版（適合直接填入學習單-23 空白框）</span>
+            <div class="handwrite-text" id="copy-summary-23">一、程式編譯與執行步驟：
+編寫原始碼 → 編譯程式(Compiler) → 產生目的碼 → 連結程式(Linker)產生可執行檔 → 載入程式(Loader)載入記憶體執行。
+
+二、常見翻譯程式：
+1. 高階語言：編譯器（整份翻譯）、直譯器（逐行翻譯）。
+2. 組合語言：組譯器。
+
+三、演算法定義與五大特性：
+定義：將解決問題的步驟以文字或圖形逐步表達的方法。
+五大特性：輸入、輸出、明確性、有限性（必在有限步驟結束）、有效性。</div>
+          </div>
+        </div>
+
+        <!-- 學習心得 -->
+        <div class="sheet-box reflection-box">
+          <div class="sheet-box-head">
+            <div class="sheet-box-title">💡 學習單-24【學習心得】</div>
+            <button class="btn btn-outline btn-sm" data-copy-target="copy-reflect-24">📋 複製心得範本</button>
+          </div>
+
+          <div class="handwrite-card">
+            <span class="handwrite-label">✍️ 標準手寫版（約 190 字・適配紙本橫線格數）</span>
+            <div class="handwrite-text" id="copy-reflect-24">透過這堂「程式設計實務」課程，我終於了解平常在電腦上點擊執行的程式，背後原來經過了嚴謹的轉換流程。我們用高階語言寫好的原始碼，必須先透過編譯程式轉換成目的碼，再經過連結程式結合成可執行檔，最後載入記憶體才能順利運作。
+此外，我也學到了「演算法」的重要性。寫程式前不能急著敲鍵盤，而是要先像規劃步驟一樣，確保解題流程符合輸入、輸出、明確性、有限性與有效性五大特性。這讓我發現程式設計不只是科技技能，更是訓練邏輯思考的好方法，對未來在商業與管理領域解決實務問題非常有幫助！</div>
+          </div>
+
+          <div class="summary-list">
+            <li>
+              <strong>✨ 寫作亮點解析（為何這樣寫容易拿高分？）</strong>
+              ① 具體提到本單元核心關鍵字（原始碼、編譯程式、連結程式、演算法五大特性）；<br />
+              ② 連結自身生活與「商業與管理職群」的邏輯思維應用；<br />
+              ③ 字數精準控制於 6～8 行橫線內，版面整潔充實。
+            </li>
+          </div>
+
+          <div class="teacher-stamp">
+            <span>【任課老師批閱】預留欄</span>
+            <span class="stamp-badge">邏輯清晰・重點完整 ✔</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         UNIT 2: 學習單 25-26 (25.jpg)
+         ==================================================================== -->
+    <section id="unit-25" class="unit-section">
+      <div class="unit-banner">
+        <div>
+          <div class="unit-kicker">MODULE 02 // WORKSHEET 25 - 26 (25.JPG)</div>
+          <h2 class="unit-title">單元二：演算法表示法、程式語言層級與資料庫概念</h2>
+          <div class="unit-meta">
+            <span class="meta-tag">職群：商業與管理職群</span>
+            <span class="meta-tag">職群主題：程式設計實務</span>
+            <span class="meta-tag accent">課程內容：1. 程式設計實務 ／ 2. 小型資料庫操作</span>
+            <span class="meta-tag">快速核對：1.(D) 2.(D) 3.(A) 4.(A) 5.(C)</span>
+          </div>
+        </div>
+        <button class="btn btn-outline btn-sm" data-open-modal="25.jpg" data-modal-title="原始學習單 25-26（25.jpg）">
+          🔍 查看原始圖檔 25.jpg
+        </button>
+      </div>
+
+      <!-- 1. 習題解答與詳解 -->
+      <div class="block-header">
+        <h3 class="block-title">
+          <span class="block-icon">01</span>
+          【習題】逐題答案與詳細解析（第 1～5 題）
+        </h3>
+      </div>
+
+      <div class="quiz-grid" id="quiz-unit-25"></div>
+
+      <!-- 圖解 3：奇偶數判別互動模擬器 -->
+      <div id="sim-odd-even" class="visual-panel">
+        <div class="visual-header">
+          <div>
+            <div class="visual-title">🧪 互動模擬器：奇偶數判別演算法（對應第 1、2、3 題）</div>
+            <div class="visual-subtitle">輸入任意正整數 N，即時觀察「流程圖」、「文字敘述」與「虛擬碼」如何依序執行 <code>① → ③ → ②</code>！</div>
+          </div>
+        </div>
+
+        <div class="sim-controls">
+          <label for="oddEvenInput" style="font-weight:700; color:var(--text-secondary);">輸入正整數 N =</label>
+          <input type="number" id="oddEvenInput" class="tech-input" value="15" min="1" max="99999" />
+          <button class="btn btn-primary btn-sm" id="btnRunOddEven">▶ 執行演算法</button>
+          <button class="btn btn-ghost btn-sm" data-preset-n="7">試試 7（奇數）</button>
+          <button class="btn btn-ghost btn-sm" data-preset-n="24">試試 24（偶數）</button>
+          <button class="btn btn-ghost btn-sm" data-preset-n="115">試試 115（學年度）</button>
+        </div>
+
+        <div class="sim-grid">
+          <!-- SVG Flowchart -->
+          <div class="flowchart-wrap">
+            <svg class="flowchart-svg" viewBox="0 0 420 430" role="img" aria-label="奇偶數判別流程圖">
+              <defs>
+                <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+                </marker>
+              </defs>
+
+              <!-- Connecting Arrows -->
+              <line x1="210" y1="54" x2="210" y2="82" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" />
+              <line x1="210" y1="132" x2="210" y2="160" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" />
+              <line x1="210" y1="212" x2="210" y2="240" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Branch Left (True: Odd) -->
+              <polyline points="145,275 88,275 88,318" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)" />
+              <text x="108" y="266" fill="#fbbf24" font-size="12" font-weight="700">是 (R=1)</text>
+
+              <!-- Branch Right (False: Even) -->
+              <polyline points="275,275 332,275 332,318" fill="none" stroke="#34d399" stroke-width="2" marker-end="url(#arrow)" />
+              <text x="282" y="266" fill="#34d399" font-size="12" font-weight="700">否 (R=0)</text>
+
+              <!-- Merge to End -->
+              <polyline points="88,366 88,402 155,402" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" />
+              <polyline points="332,366 332,402 265,402" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Node 0: Start -->
+              <g class="fc-node" id="fc-start">
+                <rect x="150" y="14" width="120" height="40" rx="20" />
+                <text x="210" y="39" text-anchor="middle">開始 (Start)</text>
+              </g>
+
+              <!-- Node 1: Step ① Input -->
+              <g class="fc-node" id="fc-step1">
+                <polygon points="105,84 335,84 315,132 85,132" />
+                <text x="210" y="113" text-anchor="middle">敘述①：輸入正整數 N</text>
+              </g>
+
+              <!-- Node 2: Step ③ Process -->
+              <g class="fc-node" id="fc-step3">
+                <rect x="92" y="162" width="236" height="50" rx="8" />
+                <text x="210" y="192" text-anchor="middle">敘述③：R = N ÷ 2 求餘數</text>
+              </g>
+
+              <!-- Node 3: Step ② Decision -->
+              <g class="fc-node" id="fc-step2">
+                <polygon points="210,240 278,275 210,310 142,275" />
+                <text x="210" y="280" text-anchor="middle">敘述② R = 1 ?</text>
+              </g>
+
+              <!-- Node 4A: Output Odd -->
+              <g class="fc-node" id="fc-odd">
+                <rect x="18" y="320" width="140" height="46" rx="8" />
+                <text x="88" y="348" text-anchor="middle">輸出：N 為奇數</text>
+              </g>
+
+              <!-- Node 4B: Output Even -->
+              <g class="fc-node" id="fc-even">
+                <rect x="262" y="320" width="140" height="46" rx="8" />
+                <text x="332" y="348" text-anchor="middle">輸出：N 為偶數</text>
+              </g>
+
+              <!-- Node 5: End -->
+              <g class="fc-node" id="fc-end">
+                <rect x="155" y="382" width="110" height="38" rx="19" />
+                <text x="210" y="406" text-anchor="middle">結束 (End)</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- Synchronized Representations -->
+          <div>
+            <div class="code-tabs">
+              <button class="code-tab active" data-code-view="pseudo">虛擬碼 (Pseudocode)</button>
+              <button class="code-tab" data-code-view="text">文字敘述</button>
+              <button class="code-tab" data-code-view="python">Python 實作</button>
+            </div>
+
+            <div class="code-box" id="codeDisplay"></div>
+
+            <div class="sim-console" id="simConsole">
+              &gt; 請點擊「▶ 執行演算法」觀察 IPO（輸入 → 處理 → 輸出）執行軌跡！
+            </div>
+
+            <div class="pipe-detail-box" style="margin-top: 14px;">
+              <div class="pipe-detail-text">
+                <strong>📊 為何第 2 題「甘特圖」不是演算法表示法？</strong><br />
+                描述演算法需呈現「邏輯步驟與條件分支」，常用：<strong>文字敘述</strong>、<strong>流程圖</strong>、<strong>虛擬碼</strong>。而<strong>甘特圖 (Gantt Chart)</strong> 是用來安排「專案時間進度」的水平長條圖，無法表達程式執行邏輯！
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 圖解 4：程式語言層級金字塔 + 即時二進位體驗機 -->
+      <div class="visual-panel">
+        <div class="visual-header">
+          <div>
+            <div class="visual-title">🗼 程式語言層級金字塔 × 機器語言即時體驗（對應第 4、5 題）</div>
+            <div class="visual-subtitle">親眼看看人類文字轉成 CPU 看得懂的「0 與 1 機器碼」有多難閱讀！</div>
+          </div>
+        </div>
+
+        <div class="lang-grid">
+          <div class="pyramid-stack">
+            <div class="lang-tier high">
+              <div>
+                <h4>🟣 高階語言（High-Level Language）</h4>
+                <p>如 Python、C、Java、BASIC。接近人類英文與數學邏輯，<strong>可讀性最高、最易開發</strong>，但須經編譯器或直譯器翻譯才能給 CPU 執行。</p>
+              </div>
+              <div class="tier-sample">if N % 2 == 1:<br />print("奇數")</div>
+            </div>
+            <div class="lang-tier asm">
+              <div>
+                <h4>🔵 組合語言（Assembly Language）</h4>
+                <p>以英文縮寫助記碼（如 <code>MOV</code>、<code>ADD</code>）取代二進位，屬於低階語言，需經<strong>組譯器 (Assembler)</strong> 翻譯。</p>
+              </div>
+              <div class="tier-sample">MOV AX, 0Fh<br />AND AX, 01h</div>
+            </div>
+            <div class="lang-tier mach">
+              <div>
+                <h4>🟢 機器語言（Machine Language）★ CPU 直接執行</h4>
+                <p>完全由 <code>0</code> 與 <code>1</code> 二進位組成。<strong>執行速度最快、不須翻譯</strong>，但對人類而言<strong>可讀性極差</strong>，因此程式設計師通常不使用。</p>
+              </div>
+              <div class="tier-sample">10111000 00001111<br />00100101 00000001</div>
+            </div>
+          </div>
+
+          <div class="binary-lab">
+            <div>
+              <div style="font-weight:800; color:var(--cyan); margin-bottom:6px;">💻 機器語言可讀性體驗機</div>
+              <p style="font-size:0.84rem; color:var(--text-secondary); margin-bottom:10px;">
+                試著輸入幾個英文字母或數字（例如 <code>CPU</code>、<code>Hi!</code>），立刻轉換成電腦底層的 0/1 二進位碼：
+              </p>
+              <input type="text" id="binaryInput" class="tech-input" style="width:100%; margin-bottom:10px;" value="CPU 115" maxlength="16" placeholder="輸入英數文字..." />
+              <div class="binary-output" id="binaryOutput"></div>
+            </div>
+            <div style="font-size:0.8rem; color:var(--text-muted);">
+              💡 體驗結論：光短短幾個字就變成一整排 0 和 1！若要手寫上萬行程式幾乎不可能除錯，這就是第 4 題選 <strong>(A) 機器語言可讀性差</strong> 的核心原因。
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 圖解 5：CPU × 演算法 × 小型資料庫整合架構（對應課程內容第 2 項） -->
+      <div class="tech-feature-banner">
+        <img src="assets/cpu-algo-tech.jpg" alt="CPU 處理器、小型資料庫與演算法流程圖科技整合圖" />
+        <div>
+          <div class="unit-kicker" style="margin-bottom:4px;">DATABASE &amp; SYSTEM ARCHITECTURE</div>
+          <h3 style="font-size:1.25rem; margin-bottom:10px;">延伸整合：程式設計 × 小型資料庫操作</h3>
+          <p style="font-size:0.92rem; color:var(--text-secondary);">
+            在學習單-25 的課程內容中同時包含「1. 程式設計實務」與「2. 小型資料庫操作」。在商業與管理實務裡，<strong>程式演算法</strong>負責運算與商業邏輯判斷，而<strong>小型資料庫（如 Access、SQLite）</strong>則負責有系統地儲存與檢索顧客、商品與訂單資料：
+          </p>
+          <div class="mini-db-grid">
+            <div class="mini-db-card">
+              <strong>📁 資料表 (Table)</strong>
+              <span>存放同類資料的二維表格（例如：商品資料表、會員資料表）。</span>
+            </div>
+            <div class="mini-db-card">
+              <strong>🔑 主鍵 (Primary Key)</strong>
+              <span>唯一識別每筆紀錄的欄位（如學號、商品編號），不可重複或空白。</span>
+            </div>
+            <div class="mini-db-card">
+              <strong>📊 欄位與紀錄</strong>
+              <span>直欄為欄位（屬性 Field），橫列為紀錄（一筆完整資料 Record）。</span>
+            </div>
+            <div class="mini-db-card">
+              <strong>⚡ CRUD 基本操作</strong>
+              <span>新增 (Create)、查詢 (Read)、修改 (Update)、刪除 (Delete)。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 學習單 25-26 重點整理 & 學習心得 -->
+      <div class="block-header">
+        <h3 class="block-title">
+          <span class="block-icon emerald">02</span>
+          【重點整理】與【學習心得】完整解答（學習單 25～26）
+        </h3>
+      </div>
+
+      <div class="dual-grid">
+        <!-- 重點整理 -->
+        <div class="sheet-box summary-box">
+          <div class="sheet-box-head">
+            <div class="sheet-box-title">📌 學習單-25【重點整理】</div>
+            <button class="btn btn-outline btn-sm" data-copy-target="copy-summary-25">📋 複製抄寫版</button>
+          </div>
+          <ul class="summary-list">
+            <li>
+              <strong>1. 演算法三種主要表示法</strong>
+              ① 文字敘述、② 流程圖 (Flowchart)、③ 虛擬碼 (Pseudocode，介於自然語言與程式語言之間)。※ 甘特圖屬於專案進度管理，非演算法工具。
+            </li>
+            <li>
+              <strong>2. IPO 演算法設計邏輯（以奇偶數判別為例）</strong>
+              輸入 (Input：讀取正整數 N) → 處理 (Process：求 N 除以 2 之餘數 R) → 判斷與輸出 (Output：若 R=1 為奇數，否則為偶數)。
+            </li>
+            <li>
+              <strong>3. 程式語言三大層級比較</strong>
+              機器語言（0 與 1，CPU 可直接執行、速度最快，但可讀性最差）→ 組合語言（需組譯器）→ 高階語言（如 BASIC、Python，最易讀寫，需編譯或直譯）。
+            </li>
+            <li>
+              <strong>4. 小型資料庫操作基礎</strong>
+              透過資料表、欄位、紀錄與主鍵管理商業資料，並搭配新增、查詢、修改、刪除 (CRUD) 提升資料處理效率。
+            </li>
+          </ul>
+
+          <div class="handwrite-card">
+            <span class="handwrite-label">✍️ 精簡抄寫版（適合直接填入學習單-25 空白框）</span>
+            <div class="handwrite-text" id="copy-summary-25">一、演算法表示方式：
+1. 文字敘述、流程圖、虛擬碼（介於自然語言與程式語言之間）。
+2. 甘特圖是用於專案排程，不是描述演算法的方式。
+
+二、演算法執行原則（IPO）：
+輸入（如輸入數值 N）→ 處理（如除以 2 求餘數 R）→ 判斷與輸出（奇數或偶數）。
+
+三、程式語言比較：
+1. 機器語言：由 0 與 1 組成，CPU 可直接執行、速度快，但可讀性差。
+2. 高階語言（如 BASIC、Python）：可讀性高，須經編譯或直譯才可執行。
+
+四、小型資料庫操作：
+以資料表（欄位、紀錄、主鍵）管理商業資訊，進行新增、查詢、修改與刪除。</div>
+          </div>
+        </div>
+
+        <!-- 學習心得 -->
+        <div class="sheet-box reflection-box">
+          <div class="sheet-box-head">
+            <div class="sheet-box-title">💡 學習單-26【學習心得】</div>
+            <button class="btn btn-outline btn-sm" data-copy-target="copy-reflect-26">📋 複製心得範本</button>
+          </div>
+
+          <div class="handwrite-card">
+            <span class="handwrite-label">✍️ 標準手寫版（約 195 字・適配紙本橫線格數）</span>
+            <div class="handwrite-text" id="copy-reflect-26">這份學習單讓我認識了如何用文字敘述、流程圖和「虛擬碼」來表達演算法。在練習「奇偶數判別」時，我發現只要把握「先輸入資料、再計算處理、最後判斷輸出」的順序，就能輕鬆理清程式邏輯，不容易寫錯步驟。
+同時，我也明白了為什麼程式設計師偏好使用高階語言而不是機器語言：雖然 CPU 只能直接執行由 0 和 1 構成的機器語言，但機器語言太難閱讀與除錯，高階語言則大幅提升了開發效率。搭配小型資料庫的資料管理觀念，讓我對未來商業資訊化應用有了更具體的想像與興趣！</div>
+          </div>
+
+          <div class="summary-list">
+            <li>
+              <strong>✨ 寫作亮點解析</strong>
+              ① 完整呼應學習單-25 的四大考點（虛擬碼、奇偶數 IPO 步驟、機器語言與高階語言差異、小型資料庫）；<br />
+              ② 語氣自然真誠，貼近國中技藝班學生的學習視角；<br />
+              ③ 可依個人課堂實際操作（如 Access 或 Python 練習）微調一兩句更添個人特色！
+            </li>
+          </div>
+
+          <div class="teacher-stamp">
+            <span>【任課老師批閱】預留欄</span>
+            <span class="stamp-badge">觀念正確・應用得當 ✔</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         ORIGINAL WORKSHEET PHOTOS REFERENCE
+         ==================================================================== -->
+    <section id="original-sheets" class="unit-section">
+      <div class="unit-banner">
+        <div>
+          <div class="unit-kicker">SOURCE ARCHIVE // ORIGINAL IMAGES</div>
+          <h2 class="unit-title">原始學習單圖檔對照區</h2>
+          <div class="unit-meta">
+            <span class="meta-tag">點擊下方圖片即可開啟高解析放大檢視</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="photo-card" data-open-modal="23.jpg" data-modal-title="原始學習單 23-24（23.jpg）">
+          <img class="photo-thumb" src="23.jpg" alt="115學年度國中技藝教育課程 學習單-23 與 學習單-24 原始照片" />
+          <div class="photo-caption">
+            <strong>📄 學習單 23-24（23.jpg）</strong>
+            <span>點擊放大檢視 ↗</span>
+          </div>
+        </div>
+        <div class="photo-card" data-open-modal="25.jpg" data-modal-title="原始學習單 25-26（25.jpg）">
+          <img class="photo-thumb" src="25.jpg" alt="115學年度國中技藝教育課程 學習單-25 與 學習單-26 原始照片" />
+          <div class="photo-caption">
+            <strong>📄 學習單 25-26（25.jpg）</strong>
+            <span>點擊放大檢視 ↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>115 學年度國中技藝教育課程｜商業與管理職群《程式設計實務》互動式學習單全解析</p>
+      <p style="margin-top:4px; font-family:var(--font-mono); font-size:0.78rem;">
+        WORKSHEET 23-24 &amp; 25-26 // COMPLETE SOLUTIONS, DIAGRAMS &amp; STUDY GUIDE
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="imageModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="modal-bar">
+        <strong id="modalTitle">原始學習單檢視</strong>
+        <button class="btn btn-ghost btn-sm" id="btnCloseModal">✕ 關閉</button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImage" src="" alt="原始學習單放大圖" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="toast">✅ 已成功複製到剪貼簿！</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
